@@ -361,6 +361,19 @@
       transform: scale(1.12);
     }
 
+    /* TikTok cover frame, mounted by JS — decorative only, clicks follow the card link */
+    .ptt-frame {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      border: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .5s ease;
+      z-index: 2;
+    }
+    .pcard.tt-on .ptt-frame { opacity: 1; }
+    .pcard.tt-on .ppbtn { opacity: 0; }
+
     /* TikTok watermark on card */
     .pcard-tt {
       position: absolute; bottom: 14px; right: 12px;
@@ -455,7 +468,7 @@
     <li><a href="#referencias">Referências</a></li>
     <li><a href="#como-usar">Como Usar</a></li>
   </ul>
-  <a href="https://vt.tiktok.com/ZS9kS4MJbuHeS-3iIeb/" target="_blank" rel="noopener" class="btn-audio">
+  <a href="https://vt.tiktok.com/ZS9PfqaLrdeC1-K2bga/" target="_blank" rel="noopener" class="btn-audio">
     <span class="wave-bars">
       <span class="wb"></span><span class="wb"></span><span class="wb"></span>
       <span class="wb"></span><span class="wb"></span>
@@ -480,7 +493,7 @@
       Uma faixa que mistura atitude, confiança e lifestyle.<br>
       Aqui você encontra referências para criar <b>do seu jeito</b> e fazer parte desse movimento.
     </p>
-    <a href="https://vt.tiktok.com/ZS9kS4MJbuHeS-3iIeb/" target="_blank" rel="noopener" class="btn-play">
+    <a href="https://vt.tiktok.com/ZS9PfqaLrdeC1-K2bga/" target="_blank" rel="noopener" class="btn-play">
       <span class="play-circle"></span>
       Ouça um Trecho
     </a>
@@ -567,28 +580,28 @@
       <a href="#grwm" class="ver-ref">Ver Referências →</a>
     </div>
     <div class="vid-grid">
-      <a href="https://vt.tiktok.com/ZSV8YQCof/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8YQCof/" target="_blank" rel="noopener" data-tt="7485856127515725111"
          class="pcard fu" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#1a0012 0%,#300025 55%,#120010 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV8YyEPv/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8YyEPv/" target="_blank" rel="noopener" data-tt="7601308878332005639"
          class="pcard fu" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#200010 0%,#38001e 55%,#160008 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV8Y55C1/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8Y55C1/" target="_blank" rel="noopener" data-tt="7654309547233824008"
          class="pcard fu" style="--i:2">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#15001a 0%,#280028 55%,#100015 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV8YpA9f/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8YpA9f/" target="_blank" rel="noopener" data-tt="7350401504781634822"
          class="pcard fu" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#1a000f 0%,#300022 55%,#12000c 100%)">
           <div class="ppbtn"></div>
@@ -608,28 +621,28 @@
       <a href="#lipsync" class="ver-ref">Ver Referências →</a>
     </div>
     <div class="vid-grid">
-      <a href="https://vt.tiktok.com/ZSV8FV7R9/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8FV7R9/" target="_blank" rel="noopener" data-tt="7652932249402297608"
          class="pcard fu" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0d0018 0%,#1e0030 55%,#08000f 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV8FHw17/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8FHw17/" target="_blank" rel="noopener" data-tt="7653500427358571783"
          class="pcard fu" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#120015 0%,#240025 55%,#0e0010 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV8FCARe/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8FCARe/" target="_blank" rel="noopener" data-tt="7654306535694159137"
          class="pcard fu" style="--i:2">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#180012 0%,#2c0022 55%,#110010 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV8F97TT/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV8F97TT/" target="_blank" rel="noopener" data-tt="7650367441675029767"
          class="pcard fu" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0e0012 0%,#200028 55%,#0a000e 100%)">
           <div class="ppbtn"></div>
@@ -649,28 +662,28 @@
       <a href="#daily" class="ver-ref">Ver Referências →</a>
     </div>
     <div class="vid-grid">
-      <a href="https://vt.tiktok.com/ZSV82PDLe/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82PDLe/" target="_blank" rel="noopener" data-tt="7610787385390959893"
          class="pcard fu" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#10001c 0%,#220030 55%,#0c0015 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV82faBe/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82faBe/" target="_blank" rel="noopener" data-tt="7634930358710062356"
          class="pcard fu" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#180010 0%,#2e0020 55%,#120010 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV82xLES/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82xLES/" target="_blank" rel="noopener" data-tt="7471049676087872823"
          class="pcard fu" style="--i:2">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0e0018 0%,#1e0028 55%,#0a0012 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV82h6ym/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82h6ym/" target="_blank" rel="noopener" data-tt="7598670763318611207"
          class="pcard fu" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#160014 0%,#280024 55%,#100010 100%)">
           <div class="ppbtn"></div>
@@ -690,28 +703,28 @@
       <a href="#pov" class="ver-ref">Ver Referências →</a>
     </div>
     <div class="vid-grid">
-      <a href="https://vt.tiktok.com/ZSV82uMWA/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82uMWA/" target="_blank" rel="noopener" data-tt="7506917549037178117"
          class="pcard fu" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0a0018 0%,#1a002c 55%,#06000f 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV82fJ8b/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82fJ8b/" target="_blank" rel="noopener" data-tt="7642376546086391062"
          class="pcard fu" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#14000e 0%,#260020 55%,#0f000a 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV82QuYk/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82QuYk/" target="_blank" rel="noopener" data-tt="7559699589620616504"
          class="pcard fu" style="--i:2">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0c001a 0%,#1e002e 55%,#080012 100%)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
-      <a href="https://vt.tiktok.com/ZSV82FJQ4/" target="_blank" rel="noopener"
+      <a href="https://vt.tiktok.com/ZSV82FJQ4/" target="_blank" rel="noopener" data-tt="7406435050352299270"
          class="pcard fu" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#160010 0%,#2a0022 55%,#10000c 100%)">
           <div class="ppbtn"></div>
@@ -735,7 +748,7 @@
   <div class="f-right fu">
     <h3>Use o Áudio</h3>
     <div class="social-btns">
-      <a href="https://vt.tiktok.com/ZS9kS4MJbuHeS-3iIeb/" target="_blank" rel="noopener" class="btn-soc btn-tt">
+      <a href="https://vt.tiktok.com/ZS9PfqaLrdeC1-K2bga/" target="_blank" rel="noopener" class="btn-soc btn-tt">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
           <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.35 6.35 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.07a8.27 8.27 0 004.84 1.55V7.17a4.85 4.85 0 01-1.07-.48z"/>
         </svg>
@@ -779,35 +792,43 @@
     });
   });
 
-  /* TikTok thumbnails via oEmbed — progressive enhancement */
-  (async () => {
-    const cards = document.querySelectorAll('.pcard[href*="tiktok"]');
-    const fetchThumb = async (url) => {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 6000);
-      try {
-        const endpoint = `https://www.tiktok.com/oembed?url=${encodeURIComponent(url)}`;
-        const res = await fetch(endpoint, { signal: controller.signal });
-        clearTimeout(timer);
-        if (!res.ok) return null;
-        const data = await res.json();
-        return data.thumbnail_url || null;
-      } catch {
-        clearTimeout(timer);
-        return null;
-      }
-    };
-    for (const card of cards) {
-      const thumbUrl = await fetchThumb(card.getAttribute('href'));
-      if (!thumbUrl) continue;
+  /* TikTok cover frames.
+     TikTok's oEmbed no longer returns `thumbnail_url` (the response now carries only
+     html/embed_product_id), so the old fetch-the-thumbnail approach could never work.
+     Instead we mount TikTok's own player iframe, which renders the real cover frame.
+     It is lazy (only when the card is near the viewport) and non-interactive, so a
+     click still opens the video on TikTok. */
+  (() => {
+    const cards = document.querySelectorAll('.pcard[data-tt]');
+    if (!cards.length) return;
+
+    const mount = (card) => {
+      if (card.dataset.ttLoaded) return;
+      card.dataset.ttLoaded = '1';
       const pthumb = card.querySelector('.pthumb');
-      if (!pthumb) continue;
-      pthumb.style.cssText += `;background-image:url(${thumbUrl});background-size:cover;background-position:center top;`;
-      /* darken so the play button stays readable */
-      const overlay = document.createElement('div');
-      overlay.style.cssText = 'position:absolute;inset:0;background:rgba(0,0,0,.25);';
-      pthumb.insertBefore(overlay, pthumb.firstChild);
-    }
+      if (!pthumb) return;
+      const frame = document.createElement('iframe');
+      frame.className = 'ptt-frame';
+      frame.src = 'https://www.tiktok.com/player/v1/' + card.dataset.tt +
+                  '?autoplay=0&controls=0&music_info=0&description=0';
+      frame.loading = 'lazy';
+      frame.title = 'Pr\u00e9via do v\u00eddeo no TikTok';
+      frame.setAttribute('allow', 'encrypted-media; picture-in-picture');
+      frame.setAttribute('allowfullscreen', '');
+      frame.addEventListener('load', () => {
+        /* let the cover paint before fading in, so no black flash */
+        setTimeout(() => card.classList.add('tt-on'), 450);
+      });
+      pthumb.appendChild(frame);
+    };
+
+    if (!('IntersectionObserver' in window)) { cards.forEach(mount); return; }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { mount(e.target); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '400px 0px' });
+    cards.forEach((c) => io.observe(c));
   })();
 </script>
 </body>
