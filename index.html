@@ -361,18 +361,21 @@
       transform: scale(1.12);
     }
 
-    /* TikTok cover frame, mounted by JS — decorative only, clicks follow the card link */
-    .ptt-frame {
+    /* Capa estatica do video (assets/thumbs) — sem dependencia do TikTok em runtime */
+    .pthumb-img {
       position: absolute; inset: 0;
       width: 100%; height: 100%;
-      border: 0;
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity .5s ease;
-      z-index: 2;
+      object-fit: cover;
+      object-position: center top;
+      z-index: 1;
     }
-    .pcard.tt-on .ptt-frame { opacity: 1; }
-    .pcard.tt-on .ppbtn { opacity: 0; }
+    .pcard.has-thumb .pthumb::before {
+      z-index: 2;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 55%, rgba(240,113,141,.14) 0%, transparent 70%),
+        linear-gradient(to bottom, rgba(0,0,0,.22) 0%, rgba(0,0,0,.10) 45%, rgba(0,0,0,.42) 100%);
+    }
+    .pcard.has-thumb .ppbtn { z-index: 3; }
 
     /* TikTok watermark on card */
     .pcard-tt {
@@ -454,6 +457,15 @@
       .footer-cta::after { display: none; }
     }
   </style>
+<script>
+  /* Se uma capa nao carregar, o card volta para o gradiente original.
+     Definido no head para ja existir quando as imagens forem lidas. */
+  window.ttFail = function (img) {
+    const card = img.closest('.pcard');
+    if (card) card.classList.remove('has-thumb');
+    img.remove();
+  };
+</script>
 </head>
 <body>
 
@@ -581,15 +593,17 @@
     </div>
     <div class="vid-grid">
       <a href="https://vt.tiktok.com/ZSV8YQCof/" target="_blank" rel="noopener" data-tt="7485856127515725111"
-         class="pcard fu" style="--i:0">
+         class="pcard fu has-thumb" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#1a0012 0%,#300025 55%,#120010 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7485856127515725111.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV8YyEPv/" target="_blank" rel="noopener" data-tt="7601308878332005639"
-         class="pcard fu" style="--i:1">
+         class="pcard fu has-thumb" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#200010 0%,#38001e 55%,#160008 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7601308878332005639.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
@@ -602,8 +616,9 @@
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV8YpA9f/" target="_blank" rel="noopener" data-tt="7350401504781634822"
-         class="pcard fu" style="--i:3">
+         class="pcard fu has-thumb" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#1a000f 0%,#300022 55%,#12000c 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7350401504781634822.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
@@ -622,29 +637,33 @@
     </div>
     <div class="vid-grid">
       <a href="https://vt.tiktok.com/ZSV8FV7R9/" target="_blank" rel="noopener" data-tt="7652932249402297608"
-         class="pcard fu" style="--i:0">
+         class="pcard fu has-thumb" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0d0018 0%,#1e0030 55%,#08000f 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7652932249402297608.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV8FHw17/" target="_blank" rel="noopener" data-tt="7653500427358571783"
-         class="pcard fu" style="--i:1">
+         class="pcard fu has-thumb" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#120015 0%,#240025 55%,#0e0010 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7653500427358571783.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV8FCARe/" target="_blank" rel="noopener" data-tt="7654306535694159137"
-         class="pcard fu" style="--i:2">
+         class="pcard fu has-thumb" style="--i:2">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#180012 0%,#2c0022 55%,#110010 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7654306535694159137.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV8F97TT/" target="_blank" rel="noopener" data-tt="7650367441675029767"
-         class="pcard fu" style="--i:3">
+         class="pcard fu has-thumb" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0e0012 0%,#200028 55%,#0a000e 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7650367441675029767.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
@@ -663,29 +682,33 @@
     </div>
     <div class="vid-grid">
       <a href="https://vt.tiktok.com/ZSV82PDLe/" target="_blank" rel="noopener" data-tt="7610787385390959893"
-         class="pcard fu" style="--i:0">
+         class="pcard fu has-thumb" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#10001c 0%,#220030 55%,#0c0015 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7610787385390959893.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV82faBe/" target="_blank" rel="noopener" data-tt="7634930358710062356"
-         class="pcard fu" style="--i:1">
+         class="pcard fu has-thumb" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#180010 0%,#2e0020 55%,#120010 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7634930358710062356.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV82xLES/" target="_blank" rel="noopener" data-tt="7471049676087872823"
-         class="pcard fu" style="--i:2">
+         class="pcard fu has-thumb" style="--i:2">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0e0018 0%,#1e0028 55%,#0a0012 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7471049676087872823.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV82h6ym/" target="_blank" rel="noopener" data-tt="7598670763318611207"
-         class="pcard fu" style="--i:3">
+         class="pcard fu has-thumb" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#160014 0%,#280024 55%,#100010 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7598670763318611207.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
@@ -704,29 +727,33 @@
     </div>
     <div class="vid-grid">
       <a href="https://vt.tiktok.com/ZSV82uMWA/" target="_blank" rel="noopener" data-tt="7506917549037178117"
-         class="pcard fu" style="--i:0">
+         class="pcard fu has-thumb" style="--i:0">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0a0018 0%,#1a002c 55%,#06000f 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7506917549037178117.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV82fJ8b/" target="_blank" rel="noopener" data-tt="7642376546086391062"
-         class="pcard fu" style="--i:1">
+         class="pcard fu has-thumb" style="--i:1">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#14000e 0%,#260020 55%,#0f000a 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7642376546086391062.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV82QuYk/" target="_blank" rel="noopener" data-tt="7559699589620616504"
-         class="pcard fu" style="--i:2">
+         class="pcard fu has-thumb" style="--i:2">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#0c001a 0%,#1e002e 55%,#080012 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7559699589620616504.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
       </a>
       <a href="https://vt.tiktok.com/ZSV82FJQ4/" target="_blank" rel="noopener" data-tt="7406435050352299270"
-         class="pcard fu" style="--i:3">
+         class="pcard fu has-thumb" style="--i:3">
         <div class="pthumb" style="--tb:linear-gradient(160deg,#160010 0%,#2a0022 55%,#10000c 100%)">
+          <img class="pthumb-img" src="assets/thumbs/7406435050352299270.jpg" alt="" loading="lazy" decoding="async" onerror="ttFail(this)">
           <div class="ppbtn"></div>
         </div>
         <span class="pcard-tt">TikTok</span>
@@ -792,44 +819,7 @@
     });
   });
 
-  /* TikTok cover frames.
-     TikTok's oEmbed no longer returns `thumbnail_url` (the response now carries only
-     html/embed_product_id), so the old fetch-the-thumbnail approach could never work.
-     Instead we mount TikTok's own player iframe, which renders the real cover frame.
-     It is lazy (only when the card is near the viewport) and non-interactive, so a
-     click still opens the video on TikTok. */
-  (() => {
-    const cards = document.querySelectorAll('.pcard[data-tt]');
-    if (!cards.length) return;
 
-    const mount = (card) => {
-      if (card.dataset.ttLoaded) return;
-      card.dataset.ttLoaded = '1';
-      const pthumb = card.querySelector('.pthumb');
-      if (!pthumb) return;
-      const frame = document.createElement('iframe');
-      frame.className = 'ptt-frame';
-      frame.src = 'https://www.tiktok.com/player/v1/' + card.dataset.tt +
-                  '?autoplay=0&controls=0&music_info=0&description=0';
-      frame.loading = 'lazy';
-      frame.title = 'Pr\u00e9via do v\u00eddeo no TikTok';
-      frame.setAttribute('allow', 'encrypted-media; picture-in-picture');
-      frame.setAttribute('allowfullscreen', '');
-      frame.addEventListener('load', () => {
-        /* let the cover paint before fading in, so no black flash */
-        setTimeout(() => card.classList.add('tt-on'), 450);
-      });
-      pthumb.appendChild(frame);
-    };
-
-    if (!('IntersectionObserver' in window)) { cards.forEach(mount); return; }
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) { mount(e.target); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '400px 0px' });
-    cards.forEach((c) => io.observe(c));
-  })();
 </script>
 </body>
 </html>
